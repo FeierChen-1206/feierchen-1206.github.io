@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Feier Chen studies applied economics at Cornell University and works across business analytics, finance, and maritime logistics.">
+<title>Feier Chen | Portfolio</title>
+<style>
+:root{color-scheme:light;--paper:#f8f6ef;--ink:#172942;--muted:#425469;--line:#d8dcd9;--accent:#196458;--card:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.65 system-ui,sans-serif}
+.wrap{width:min(100% - 2.5rem,66rem);margin-inline:auto}
+a{color:var(--accent);text-underline-offset:.22em}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+header{position:sticky;top:0;z-index:1;background:var(--paper);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:.4rem 1.2rem;padding-block:.8rem;flex-wrap:wrap}
+nav a{font-size:.9rem;color:var(--ink);text-decoration:none}
+nav a:hover{text-decoration:underline}
+.brand{font-weight:750}
+.nav-links{display:flex;flex-wrap:wrap;gap:.3rem 1rem}
+section{padding-block:clamp(2rem,6vw,4rem);border-bottom:1px solid var(--line);scroll-margin-top:8rem}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:2rem}
+h1,h2,h3,p{margin:0}
+h1,h2{font-family:Georgia,serif;line-height:1.08;font-weight:normal}
+h1{font-size:clamp(3rem,8vw,6.5rem);letter-spacing:-.05em}
+h2{font-size:clamp(2rem,4vw,3.3rem);letter-spacing:-.035em;margin-bottom:1.35rem}
+h3{font-size:1.15rem;line-height:1.35}
+p+p{margin-top:.6rem}
+.title{font-size:clamp(1.1rem,3vw,1.5rem);margin-top:.65rem}
+.lead{color:var(--muted);max-width:64ch;margin-block:.7rem 1rem}
+.portrait{position:relative;display:grid;place-items:center;width:clamp(7rem,21vw,13rem);aspect-ratio:1;overflow:hidden;border-radius:50%;background:#dce8e2;color:var(--accent);font:clamp(2.5rem,7vw,4.5rem) Georgia,serif}
+.portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1rem}
+.card{padding:1.3rem;border:1px solid var(--line);border-radius:.8rem;background:var(--card)}
+.stack{display:grid;gap:1rem}
+.meta{font-size:.92rem;color:var(--muted);margin-block:.35rem .6rem}
+.card ul{margin:.5rem 0 0;padding-left:1.2rem}
+.card li+li{margin-top:.4rem}
+.tags{display:flex;flex-wrap:wrap;gap:.55rem;list-style:none;padding:0;margin:0}
+.tags li{padding:.3rem .75rem;border-radius:99rem;background:#e2eae5}
+footer{padding-block:1.4rem;color:var(--muted);font-size:.9rem}
+@media(max-width:540px){.hero{grid-template-columns:1fr;gap:1.15rem}.portrait{grid-row:1}nav{align-items:flex-start}}
+</style>
+</head>
+<body>
+<header><nav class="wrap" aria-label="Main navigation">
+<a class="brand" href="#home">Feier Chen</a>
+<div class="nav-links"><a href="#about">About</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div>
+</nav></header>
+<main class="wrap">
+<section id="home" class="hero" aria-labelledby="name">
+<div><h1 id="name">Feier Chen</h1><p class="title">MPS student in Applied Economics and Management</p><p class="lead">Cornell University, Dyson School</p><a href="#projects">Explore my projects</a></div>
+<div class="portrait"><span aria-hidden="true">FC</span><img id="headshot" alt="Portrait of Feier Chen" hidden></div>
+</section>
+<section id="about"><h2>About</h2><p>I’m an MPS student at Cornell’s Dyson School concentrating in Sustainable Business and Economic Policy. My experience spans maritime logistics, corporate finance, and applied economic research. I’m interested in using data to make better decisions about operations and investment.</p></section>
+<section id="experience"><h2>Experience</h2><div class="stack">
+<article class="card"><h3>Shanghai Marti Chemicals Co., Ltd.</h3><p class="meta">Part-time Finance Intern · September 2021–Present</p><ul><li>Built financial forecasting models to support capital allocation decisions.</li><li>Helped automate invoice processing, reducing data entry errors by 20% and improving audit trails.</li></ul></article>
+<article class="card"><h3>Hanxin Shipping Co., Ltd.</h3><p class="meta">Sales &amp; Business Development Intern · June 2021–August 2025</p><ul><li>Tracked shipment schedules, equipment availability, and cargo capacity to coordinate with freight forwarders and traders.</li><li>Prepared freight quotations using market rates, bunker surcharges, and port fees.</li></ul></article>
+<article class="card"><h3>China State Construction Engineering Corporation Ltd.</h3><p class="meta">Corporate Investment Banking Division Intern · December 2023–January 2024</p><ul><li>Mapped the wind power sector using data on installed capacity, curtailment, and competition.</li><li>Supported financial due diligence on Jilin Carbon Valley by tracing data sources and evaluating its supply chain.</li></ul></article>
+</div></section>
+<section id="education"><h2>Education</h2><div class="grid">
+<article class="card"><h3>Cornell University</h3><p class="meta">Charles H. Dyson School of Applied Economics and Management</p><p>Master of Professional Studies in Applied Economics and Management</p><p>Sustainable Business and Economic Policy</p></article>
+<article class="card"><h3>Syracuse University</h3><p class="meta">Undergraduate studies</p><p>Economics and Entrepreneurship &amp; Emerging Enterprises</p><p>Renée Crown University Honors Program</p></article>
+</div></section>
+<section id="projects"><h2>Selected projects</h2><div class="grid">
+<article class="card"><h3>Cyclone Early Warning in Bangladesh</h3><p class="meta">Cornell MPS capstone</p><p>Used logistic regression to study how cyclone warning lead times relate to household property losses. Coordinated the team report and designed the research poster.</p></article>
+<article class="card"><h3>California Bank Data Analysis</h3><p class="meta">Python and pandas</p><p>Analyzed quarterly data from 142 banks to compare financial performance by asset size and examine how outliers affected the results.</p></article>
+</div></section>
+<section id="skills"><h2>Skills</h2><ul class="tags">
+<li>Python</li><li>SQL</li><li>Excel and VBA</li><li>Statistical modeling</li><li>Financial modeling</li><li>Freight pricing</li><li>Supply chain documentation</li><li>Mandarin and English</li>
+</ul></section>
+<section id="contact"><h2>Contact</h2><a href="https://www.linkedin.com/in/feier-chen-2539772a9/">Connect on LinkedIn</a></section>
+</main>
+<footer class="wrap">Feier Chen</footer>
+<script>
+const headshot = document.querySelector('#headshot');
+headshot.addEventListener('load', () => { headshot.hidden = false; });
+headshot.src = 'profile.jpg';
+</script>
+</body>
+</html>
